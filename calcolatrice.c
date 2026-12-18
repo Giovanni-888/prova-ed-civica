@@ -6,7 +6,7 @@ int main() {
     char saluto[30] = "Hello";
     char destinatario[] = " World!";
     char copiaa[30]; 
-    
+    // sono alessio
         //e lui sacrifica la regina, scacco matto‼‼‼‼‼‼‼‼‼‼
 
     
