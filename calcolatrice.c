@@ -5,7 +5,7 @@ int main() {
     // Dichiarazione con spazio sufficiente per la concatenazione
     char saluto[30] = "Hello";
     char destinatario[] = " World!";
-    char copia[30];
+    char addio(29);
 
     // 1. Concatenazione (aggiunge destinatario in fondo a saluto)
     strcat(saluto, destinatario);
