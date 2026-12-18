@@ -6,6 +6,7 @@ int main() {
     char saluto[30] = "Hello";
     char destinatario[] = " World!";
     char copiaa[30];
+    
 
 
     
@@ -20,7 +21,7 @@ int main() {
     // 3. Modifica diretta di un singolo carattere tramite indice
     saluto[0] = 'h'; // Cambia 'H' in 'h'
     printf("Modificata: %s\n", saluto); // Output: hello World!
-
+printf("salve\n");
     // 4. Copia di una stringa in un'altra variabile
     strcpy(copia, saluto);
 
