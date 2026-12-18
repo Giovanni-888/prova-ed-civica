@@ -5,9 +5,9 @@ int main() {
     // Dichiarazione con spazio sufficiente per la concatenazione
     char saluto[30] = "Hello";
     char destinatario[] = " World!";
-    char copiaa[30]; //.
+    char copiaa[30]; 
     
-
+        //e lui sacrifica la regina, scacco matto‼‼‼‼‼‼‼‼‼‼
 
     
 
