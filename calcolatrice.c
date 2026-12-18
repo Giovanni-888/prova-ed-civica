@@ -29,7 +29,7 @@ printf("salve\n");
     if (strcmp(saluto, copia) == 0) {
         printf("Le due stringhe sono uguali.\n");
     }
-
+    printf("il professore caldi è bravo");
     return 0;
 }
 
