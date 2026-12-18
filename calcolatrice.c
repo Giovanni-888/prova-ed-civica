@@ -16,22 +16,7 @@ int main() {
     scanf("%lf %lf", &num1, &num2);
 
     // Esegue l'operazione in base alla scelta
-    switch (operatore) {
-        case '+':
-            printf("Risultato: %.2lf + %.2lf = %.2lf\n", num1, num2, num1 + num2);
-            break;
-        case '-':
-            printf("Risultato: %.2lf - %.2lf = %.2lf\n", num1, num2, num1 - num2);
-            break;
-        case '*':
-            printf("Risultato: %.2lf * %.2lf = %.2lf\n", num1, num2, num1 * num2);
-            break;
-        case '/':
-            if (num2 != 0.0)
-                printf("Risultato: %.2lf / %.2lf = %.2lf\n", num1, num2, num1 / num2);
-            else
-                printf("Errore: Impossibile dividere per zero!\n");
-            break;
+    switch (op
         default:
             printf("Errore: Operatore non valido!\n");
     }
